@@ -10,7 +10,7 @@
 <p><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=bKBUQwlm7AYOG9ur-1">와이어프레임</a></p>
 
 <h2>👮🏻 그라운드 룰</h2>
-<p><a href="">그라운드 룰</a><p>
+<p><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%90-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a><p>
 <p><a href="">깃허브 컨벤션</a><p>
 <p><a href="">코드 컨벤션</a><p>
 <p><a href="">문서화 컨벤션</a><p>
