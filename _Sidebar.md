@@ -1,5 +1,3 @@
-<h1><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki">🏠 Home</a></h1>
-
 <section>
     <h1>😎 웨베베베벱</h1>
     <ul>
