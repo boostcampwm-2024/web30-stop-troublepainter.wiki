@@ -29,7 +29,7 @@
 <section>
     <h2>📗 회의록</h2>
     <p><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.24-%EC%8A%A4%EB%AA%B0%ED%86%A1-&-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D">10.24 스몰톡 & 브레인스토밍</a></p>
-    <p><a href="">10.28 주제 & 컨벤션 결정</a></p>
+    <p><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.28-%EC%A3%BC%EC%A0%9C-&-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B2%B0%EC%A0%95">10.28 주제 & 컨벤션 결정</a></p>
     <p><a href="">10.29 주제 & 요구사항 작성</a></p>
     <p><a href="">10.28 기획 정리 및 와이어프레임 작성</a></p>
     <p><a href="">10.31 디자인 & 기술 선정</a></p>
