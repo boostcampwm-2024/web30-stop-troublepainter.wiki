@@ -8,7 +8,7 @@
 </section>
 
 <section>
-    <h2>👮🏻 그라운드 룰</h2>
+    <h2>👮🏻 팀 규칙</h2>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%90-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98">깃허브 컨벤션</a></li>
