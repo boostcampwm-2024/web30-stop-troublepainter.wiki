@@ -1,17 +1,28 @@
-<h2><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki">🏠 Home</a></h2>
+<h1><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki">🏠 Home</a></h1>
 
-<h2>😎 웨베베베벱</h2>
-<p><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-%ED%8C%80-%EC%86%8C%EA%B0%9C">팀 소개</a></p>
-<p><a href="https://www.figma.com/board/LkLgMK4wzJEmiL4sP925ze/Naver-Boostcamp-Web30?node-id=0-1&t=SLGlpJ0UpALo7KHA-1">아이스브레이킹</a></p>
-<p><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f8012b6c0f9aa5de5343d?pvs=4">갤러리</a></p>
+<section>
+    <h1>😎 웨베베베벱</h1>
+    <ul>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-%ED%8C%80-%EC%86%8C%EA%B0%9C">팀 소개</a></li>
+        <li><a href="https://www.figma.com/board/LkLgMK4wzJEmiL4sP925ze/Naver-Boostcamp-Web30?node-id=0-1&t=SLGlpJ0UpALo7KHA-1">아이스브레이킹</a></li>
+        <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f8012b6c0f9aa5de5343d?pvs=4">갤러리</a></li>
+    </ul>
+</section>
 
-<h2>👮🏻 그라운드 룰</h2>
-<p><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%90-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a><p>
-<p><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98">깃허브 컨벤션</a><p>
-<p><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">코드 컨벤션</a><p>
-<p><a href="">문서화 컨벤션</a><p>
+<section>
+    <h2>👮🏻 그라운드 룰</h2>
+    <ul>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%90-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98">깃허브 컨벤션</a></li>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">코드 컨벤션</a></li>
+        <li><a href="#">문서화 컨벤션</a></li>
+    </ul>
+</section>
 
-<h2>💻 프로젝트</h2>
-<p><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10?pvs=4">기획서</a></p>
-<p><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=bKBUQwlm7AYOG9ur-1">와이어프레임 & 디자인</a></p>
-
+<section>
+    <h2>💻 프로젝트</h2>
+    <ul>
+        <li><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10?pvs=4">기획서</a></li>
+        <li><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=bKBUQwlm7AYOG9ur-1">와이어프레임 & 디자인</a></li>
+    </ul>
+</section>
