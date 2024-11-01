@@ -35,3 +35,10 @@
         <li><a href="">10/31 디자인 & 기술 선정</a></li>
     </ul>
 </section>
+
+<section>
+    <h2>🤔 주간 회고</h2>
+    <ul>
+        <li><a href="">WEEK 01</a></li>
+    </ul>
+</section>
