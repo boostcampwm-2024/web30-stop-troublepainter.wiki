@@ -24,3 +24,14 @@
         <li><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=bKBUQwlm7AYOG9ur-1">와이어프레임 & 디자인</a></li>
     </ul>
 </section>
+
+<section>
+    <h2>📄 회의록</h2>
+    <ul>
+        <li><a href="">10/24 스몰톡 & 브레인스토밍</a></li>
+        <li><a href="">10/28 주제 & 컨벤션 결정</a></li>
+        <li><a href="">10/29 주제 & 요구사항 작성</a></li>
+        <li><a href="">10/28 기획 정리 및 와이어프레임 작성</a></li>
+        <li><a href="">10/31 디자인 & 기술 선정</a></li>
+    </ul>
+</section>
