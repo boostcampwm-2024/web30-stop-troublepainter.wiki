@@ -13,5 +13,5 @@
 
 <h2>💻 프로젝트</h2>
 <p><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10?pvs=4">기획서</a></p>
-<p><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=bKBUQwlm7AYOG9ur-1">와이어프레임</a></p>
+<p><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=bKBUQwlm7AYOG9ur-1">와이어프레임 & 디자인</a></p>
 
