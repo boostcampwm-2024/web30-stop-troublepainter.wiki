@@ -21,7 +21,7 @@
     <h2>💻 프로젝트</h2>
     <ul>
         <li><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10?pvs=4">기획서</a></li>
-        <li><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0-1&t=bKBUQwlm7AYOG9ur-1">와이어프레임 & 디자인</a></li>
+        <li><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-UI-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=71-124&node-type=canvas&t=t6uf1LpNrAtltusj-0">와이어프레임 & 디자인</a></li>
         <li><a href="https://inquisitive-beret-c36.notion.site/Product-Backlog-12855cd93d4f80f99c8fdd3c7e2c483b?pvs=4">백로그</a></li>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a></li>
     </ul>
