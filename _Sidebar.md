@@ -28,9 +28,11 @@
 </section>
 
 <section>
-    <h2>🔄 스크럼 기록</h2>
+    <h2>🔄 스프린트 기록</h2>
     <ul>
-        <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f801697b2fb42119d657c?pvs=4">데일리 스크럼</a></li>
+        <li><a href="">WEEK 01 주간 계획</a></li>
+        <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f801697b2fb42119d657c?pvs=4">WEEK 01 데일리 스크럼</a></li>
+        <li><a href="">WEEK 01 주간 회고</a></li>
     </ul>
 </section>
 
@@ -43,12 +45,6 @@
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.30-%EA%B8%B0%ED%9A%8D-%EC%A0%95%EB%A6%AC-%EB%B0%8F-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84-%EC%9E%91%EC%84%B1">10.30 기획 정리 및 와이어프레임 작성</a></li>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.31-%EB%94%94%EC%9E%90%EC%9D%B8-&-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">10.31 디자인 & 기술 선정</a></li>
         <li><a href="">11.04 2주차 주간 계획 수립</a></li>
-    </ul>
-</section>
-
-<section>
-    <h2>🤔 주간 회고</h2>
-    <ul>
-        <li><a href="">WEEK 01</a></li>
+        <li><a href="">11.05 프로덕트 백로그 설정</a></li>
     </ul>
 </section>
