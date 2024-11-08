@@ -1,5 +1,5 @@
 <details>
-    <summary>11월 4일 월요일</summary>
+    <summary>10월 29일 화</summary>
 
 # 🎁 오늘의 TMI
 
