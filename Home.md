@@ -47,6 +47,38 @@
 
 <br />
 
+
+
+## 웨베베베벱 팀 소개
+
+5명의 못말리는 FE 개발자들이 모인 팀이에요. 현재 프로젝트에서 저희는 5명 전부 풀스택을 담당합니다!
+
+<table align="center">
+  <tr>
+    <th><a href="https://github.com/kwaksj329">곽수정</a></th>
+    <th><a href="https://github.com/rhino-ty">윤태연</a></th>
+    <th><a href="https://github.com/sweetyr928">유미라</a></th>
+    <th><a href="https://github.com/aeujoung">정다솔</a></th>
+    <th><a href="https://github.com/choiseona">최선아</a></th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/51fab285-bd79-420e-8626-c0ed8ee495e4" width="120" height="120"></td>
+    <td><img src="https://github.com/user-attachments/assets/7859d594-9d43-439a-a035-af040d1b368b" width="120" height="120"></td>
+    <td><img src="https://github.com/user-attachments/assets/c1abc9ca-780d-4677-825b-c18eed526fa1" width="120" height="120"></td>
+    <td><img src="https://github.com/user-attachments/assets/4c45e9b6-eb90-4257-bdfb-faf5b3eacde0" width="120" height="120"></td>
+    <td><img src="https://github.com/user-attachments/assets/b435b634-f676-407a-8fba-18c9bc1ace40" width="120" height="120"></td>
+  </tr>
+  <tr align="center">
+    <td>👑 팀장</td>
+    <td>부팀장</td>
+    <td>BE 팀장</td>
+    <td>시간 지킴이</td>
+    <td>FE 팀장</td>
+  </tr>
+</table>
+
+<br />
+
 ## 기술 스택
 
 <div align=center>
@@ -121,31 +153,3 @@
 </table>
 
 <br>
-
-## 웨베베베벱 팀 소개
-
-5명의 못말리는 FE 개발자들이 모인 팀이에요. 현재 프로젝트에서 저희는 5명 전부 풀스택을 담당합니다!
-
-<table align="center">
-  <tr>
-    <th><a href="https://github.com/kwaksj329">곽수정</a></th>
-    <th><a href="https://github.com/rhino-ty">윤태연</a></th>
-    <th><a href="https://github.com/sweetyr928">유미라</a></th>
-    <th><a href="https://github.com/aeujoung">정다솔</a></th>
-    <th><a href="https://github.com/choiseona">최선아</a></th>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/51fab285-bd79-420e-8626-c0ed8ee495e4" width="120" height="120"></td>
-    <td><img src="https://github.com/user-attachments/assets/7859d594-9d43-439a-a035-af040d1b368b" width="120" height="120"></td>
-    <td><img src="https://github.com/user-attachments/assets/c1abc9ca-780d-4677-825b-c18eed526fa1" width="120" height="120"></td>
-    <td><img src="https://github.com/user-attachments/assets/4c45e9b6-eb90-4257-bdfb-faf5b3eacde0" width="120" height="120"></td>
-    <td><img src="https://github.com/user-attachments/assets/b435b634-f676-407a-8fba-18c9bc1ace40" width="120" height="120"></td>
-  </tr>
-  <tr align="center">
-    <td>👑 팀장</td>
-    <td>부팀장</td>
-    <td>BE 팀장</td>
-    <td>시간 지킴이</td>
-    <td>FE 팀장</td>
-  </tr>
-</table>
