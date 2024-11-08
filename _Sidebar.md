@@ -24,6 +24,7 @@
         <li><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo/%EC%9B%A8%EB%B2%A0%EB%B2%B1-UI-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=71-124&node-type=canvas&t=t6uf1LpNrAtltusj-0">와이어프레임 & 디자인</a></li>
         <li><a href="https://github.com/orgs/boostcampwm-2024/projects/212">백로그</a></li>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a></li>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">기술 스택</a></li>
     </ul>
 </section>
 
