@@ -28,6 +28,13 @@
 </section>
 
 <section>
+    <h2>🪵 웨베벱 기술로그</h2>
+    <ul>
+        <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f80c98173d37987e03659?pvs=4">기술 로그 & 트러블 슈팅</a></li>
+    </ul>
+</section>
+
+<section>
     <h2>🔄 스프린트 기록</h2>
     <ul>
         <li><a href="">WEEK 01 주간 계획</a></li>
