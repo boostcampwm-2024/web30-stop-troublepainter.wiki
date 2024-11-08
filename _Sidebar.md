@@ -67,6 +67,6 @@
     </ul>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.04-2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">11.04 2주차 주간 계획 수립</a></li>
-        <li><a href="">11.05 프로덕트 백로그 설정</a></li>
+        <li>11.05 프로덕트 백로그 설정</li>
     </ul>
 </section>
