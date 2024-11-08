@@ -35,6 +35,14 @@
 </section>
 
 <section>
+    <h2>🪄 데모 공유</h2>
+    <ul>
+        <li><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10?pvs=4">1주차 기술 공유</a></li>
+        <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f80c98173d37987e03659?pvs=4">2주차 데모 데이</a></li>
+    </ul>
+</section>
+
+<section>
     <h2>🔄 스프린트 기록</h2>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D">WEEK 01 주간 계획</a></li>
