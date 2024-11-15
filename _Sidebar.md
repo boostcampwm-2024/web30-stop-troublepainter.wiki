@@ -41,6 +41,7 @@
     <ul>
         <li><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10?pvs=4">1주차 기술 공유</a></li>
         <li><a href="https://inquisitive-beret-c36.notion.site/2-13055cd93d4f8139ac34ec52f9dce48a?pvs=4">2주차 데모 데이</a></li>
+        <li><a href="https://www.miricanvas.com/v/13wqa8o">3주차 데모 데이</a></li>
     </ul>
 </section>
 
