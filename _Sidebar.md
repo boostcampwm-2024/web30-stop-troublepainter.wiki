@@ -59,7 +59,7 @@
     </ul>
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D">WEEK 03 주간 계획</a></li>
-        <li>WEEK 03 데일리 스크럼</li>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">WEEK 03 데일리 스크럼</a></li>
         <li>WEEK 03 주간 회고</li>
     </ul>
 </section>
