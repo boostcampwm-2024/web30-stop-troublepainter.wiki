@@ -62,6 +62,11 @@
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">WEEK 03 데일리 스크럼</a></li>
         <li>WEEK 03 주간 회고</li>
     </ul>
+    <ul>
+        <li>WEEK 04 주간 계획</li>
+        <li>WEEK 04 데일리 스크럼</li>
+        <li>WEEK 04 주간 회고</li>
+    </ul>
 </section>
 
 <section>
@@ -69,12 +74,12 @@
     <ul>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.24-%EC%8A%A4%EB%AA%B0%ED%86%A1-&-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D">10.24 스몰톡 & 브레인스토밍</a></li>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.28-%EC%A3%BC%EC%A0%9C-&-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B2%B0%EC%A0%95">10.28 주제 & 컨벤션 결정</a></li>
-        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.29-%EC%A3%BC%EC%A0%9C-&-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%9E%91%EC%84%B1">10.29 주제 & 요구사항 작성</a></li>
-        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.30-%EA%B8%B0%ED%9A%8D-%EC%A0%95%EB%A6%AC-%EB%B0%8F-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84-%EC%9E%91%EC%84%B1">10.30 기획 정리 및 와이어프레임 작성</a></li>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.29-%EC%A3%BC%EC%A0%9C-&-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%98%EA%B9%8C%EC%A7%80">10.29 주제 & 요구사항 작성</a></li>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.30-%EA%B8%B0%ED%9A%8D-%EC%A0%95%EB%A6%AC-%EB%B0%8F-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%80-%EC%9E%91%EC%84%B1">10.30 기획 정리 및 와이어프레임 작성</a></li>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.31-%EB%94%94%EC%9E%90%EC%9D%B8-&-%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95">10.31 디자인 & 기술 선정</a></li>
-    </ul>
-    <ul>
         <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.04-2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">11.04 2주차 주간 계획 수립</a></li>
         <li>11.05 프로덕트 백로그 설정</li>
-    </ul>
+        <li>11.11 3주차 주간 계획 수립</li>
+        <li>11.18 4주차 주간 계획 수립</li>
+</ul>
 </section>
