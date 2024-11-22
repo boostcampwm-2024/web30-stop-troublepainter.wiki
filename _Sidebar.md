@@ -31,7 +31,7 @@
 <section>
     <h2>🪵 웨베벱 기술로그</h2>
     <ul>
-        <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f80c98173d37987e03659?pvs=4">기술 로그 & 트러블 슈팅</a></li>
+        <li><a href="https://inquisitive-beret-c36.notion.site/54465be22f8249869dd9a50de95acf35?v=81313eaa58764daa893b64c4114de7b0&pvs=4">기술 로그 & 트러블 슈팅</a></li>
     </ul>
 </section>
 
