@@ -67,6 +67,11 @@
         <li>WEEK 04 데일리 스크럼</li>
         <li>WEEK 04 주간 회고</li>
     </ul>
+    <ul>
+        <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-05-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D">WEEK 05 주간 계획</a></li>
+        <li>WEEK 05 데일리 스크럼</li>
+        <li>WEEK 05 주간 회고</li>
+    </ul>
 </section>
 
 <section>
