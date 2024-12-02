@@ -16,12 +16,7 @@ Tailwind CSS는 **유틸리티 전용 클래스**를 사용하는 CSS 라이브�
 
 ### 1. clsx
 
-<aside>
-<img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/3aa3ca79-3361-4049-ac61-3a975806dc9a/a8d01421-c5c6-4a9f-9d62-92809b99f685/Rhino_%E1%84%84%E1%85%A9%E1%86%BC%E1%84%80%E1%85%B3%E1%86%AF.png" alt="https://prod-files-secure.s3.us-west-2.amazonaws.com/3aa3ca79-3361-4049-ac61-3a975806dc9a/a8d01421-c5c6-4a9f-9d62-92809b99f685/Rhino_%E1%84%84%E1%85%A9%E1%86%BC%E1%84%80%E1%85%B3%E1%86%AF.png" width="40px" />
-
-조건부 클래스를 직관적으로 결합할 수 있게 해주는 작은 유틸리티 라이브러리
-
-</aside>
+> 조건부 클래스를 직관적으로 결합할 수 있게 해주는 작은 유틸리티 라이브러리
 
 ```tsx
 clsx('base-class', isActive && 'active-class')
@@ -31,12 +26,7 @@ clsx('base-class', isActive && 'active-class')
 
 ### 2. tailwind-merge
 
-<aside>
-<img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/3aa3ca79-3361-4049-ac61-3a975806dc9a/a8d01421-c5c6-4a9f-9d62-92809b99f685/Rhino_%E1%84%84%E1%85%A9%E1%86%BC%E1%84%80%E1%85%B3%E1%86%AF.png" alt="https://prod-files-secure.s3.us-west-2.amazonaws.com/3aa3ca79-3361-4049-ac61-3a975806dc9a/a8d01421-c5c6-4a9f-9d62-92809b99f685/Rhino_%E1%84%84%E1%85%A9%E1%86%BC%E1%84%80%E1%85%B3%E1%86%AF.png" width="40px" />
-
-Tailwind 클래스 간의 충돌을 CSS스럽게 해결해주는 라이브러리
-
-</aside>
+> Tailwind 클래스 간의 충돌을 CSS스럽게 해결해주는 라이브러리
 
 ```tsx
 twMerge('px-2 py-1', 'p-3') // -> 'p-3'
@@ -45,12 +35,7 @@ twMerge('text-red-500', 'text-blue-500') // -> 'text-blue-500'
 
 ### 3. class-variance-authority (cva)
 
-<aside>
-<img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/3aa3ca79-3361-4049-ac61-3a975806dc9a/a8d01421-c5c6-4a9f-9d62-92809b99f685/Rhino_%E1%84%84%E1%85%A9%E1%86%BC%E1%84%80%E1%85%B3%E1%86%AF.png" alt="https://prod-files-secure.s3.us-west-2.amazonaws.com/3aa3ca79-3361-4049-ac61-3a975806dc9a/a8d01421-c5c6-4a9f-9d62-92809b99f685/Rhino_%E1%84%84%E1%85%A9%E1%86%BC%E1%84%80%E1%85%B3%E1%86%AF.png" width="40px" />
-
-컴포넌트의 variant별 클래스를 타입 안전하게 관리할 수 있게 해주는 라이브러리
-
-</aside>
+> 컴포넌트의 variant별 클래스를 타입 안전하게 관리할 수 있게 해주는 라이브러리
 
 ```tsx
 const buttonVariants = cva('base-button-styles', {
