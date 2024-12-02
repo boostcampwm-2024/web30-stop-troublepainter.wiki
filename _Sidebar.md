@@ -41,7 +41,7 @@
     <li><a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">WebRTC에 대하여</a></li>
     <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
     <li><a href="https://www.notion.so/WebRTC-1-1-1-Mesh-d12ee68450f446169c07093c6110e5ac">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
-    <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
+    <li><a href="https://www.notion.so/WebRTC-2-1-N-Mesh-9b97474b02d74525b0ae34c6c072f08e">WebRTC 실습 (2) : 1:N Mesh 방식</a></li>
     </ul>
     </details>
     <details>  
@@ -50,7 +50,7 @@
     <li><a href="https://www.notion.so/1-fc69ec2eaa8a459d8a813b1195586dc5">인프라 실습(1) : 인스턴스 생성</a></li>
     <li><a href="https://www.notion.so/2-60696192ca2c4e518d560405ed0faff5">인프라 실습(2) : 도커 없이 배포하기</a></li>
     <li><a href="https://www.notion.so/3-CI-CD-70aaf8ff6bbb4068a60649aa0c8c1d81">인프라 실습(3) : 도커 없이 배포하기 + CI/CD</a></li>
-    <li><a href="https://www.notion.so/WebRTC-2-1-N-Mesh-9b97474b02d74525b0ae34c6c072f08e">WebRTC 실습 (2) : 1:N Mesh 방식 </a></li>
+    <li><a href="https://www.notion.so/4-CI-CD-3a74c5116c2b45698b4eed53d009c961">인프라 실습(4) : 도커로 배포하기 + CI/CD</a></li>
     </ul>
     </details>
     <details>  
