@@ -35,7 +35,7 @@
     </ul>
     </details>
     <details>  
-    <summary>2. 실시간 통신</summary>  
+    <summary>2. 실시간 드로잉 게임을 위한 실시간 통신 구축기</summary>  
     <ul>
     <li><a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">WebRTC에 대하여</a></li>
     <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
@@ -44,7 +44,7 @@
     </ul>
     </details>
     <details>  
-    <summary>3. 인프라 및 배포 </summary>  
+    <summary>3. 인프라 및 배포</summary>  
     <ul>
     <li><a href="https://www.notion.so/1-fc69ec2eaa8a459d8a813b1195586dc5">인프라 실습(1) : 인스턴스 생성</a></li>
     <li><a href="https://www.notion.so/2-60696192ca2c4e518d560405ed0faff5">인프라 실습(2) : 도커 없이 배포하기</a></li>
@@ -54,7 +54,7 @@
     </ul>
     </details>
     <details>  
-    <summary>4. 라이브러리 없이 Canvas 구현하기 </summary>  
+    <summary>4. 라이브러리 없이 Canvas 구현하기</summary>  
     <ul>
 <li><a href="https://www.notion.so/Canvas-85ced3a737d749439253084021ef45e4?pvs=4">Canvas 마스터클래스</a></li>
 <li><a href="https://www.notion.so/canvas-4e4543e52e8d4d10a4c63a01f04b4a2a?pvs=4">Canvas 기본 기능 주요 이슈 및 해결</a></li>
@@ -64,7 +64,7 @@
     </ul>
     </details>
     <details>  
-    <summary>5. 캔버스 동기화를 위해 CRDT 적용하기 </summary>  
+    <summary>5. 캔버스 동기화를 위해 CRDT 적용하기</summary>  
     <ul>
     <li><a href="https://inquisitive-beret-c36.notion.site/CRDT-Last-Write-Wins-3ff9117642d64ac3b599448d50e56c09?pvs=4">CRDT (Last-Write-Wins)</a></li>
     <li><a href="https://inquisitive-beret-c36.notion.site/8e3450261f5a425ba9b7198728c1b07f?pvs=4">브라우저 환경 테스트 툴 비교하기</a></li>
