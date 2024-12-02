@@ -80,7 +80,7 @@
     <li><a href="https://inquisitive-beret-c36.notion.site/1-928b5203c36944b5bb65f81f3294f3dc?pvs=4">웹 접근성</a></li>
 <li><a href="https://www.notion.so/zustand-a3f6020305e44aff91d9d51674af99cd?pvs=4">zustand 기본부터 기초 사용 까지</a></li>
 <li><a href="https://www.notion.so/tailwind-36f799fc275e4f6fa703f3ae0d078efe?pvs=4">tailwind 기초 학습</a></li>
-<li><a href="https://www.notion.so/filter-0f9141148f2e4ffeb47b6f0b9dac41fc?pvs=4"><filter> 스터디 (미사용) </a></li>
+<li><a href="https://www.notion.so/filter-0f9141148f2e4ffeb47b6f0b9dac41fc?pvs=4">svg filter 스터디 (미사용) </a></li>
     </ul>
     </details>
 </section>
