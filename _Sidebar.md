@@ -28,9 +28,48 @@
 
 <section>
     <h2>🪵 웨베벱 기술로그</h2>
+    <details>  
+    <summary>1. 개발 환경 세팅 및 프로젝트 문서화</summary>  
     <ul>
-        <li><a href="https://inquisitive-beret-c36.notion.site/54465be22f8249869dd9a50de95acf35?v=81313eaa58764daa893b64c4114de7b0&pvs=4">기술 로그 & 트러블 슈팅</a></li>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
     </ul>
+    </details>
+    <details>  
+    <summary>2. 실시간 통신</summary>  
+    <ul>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    </ul>
+    </details>
+    <details>  
+    <summary>3. 인프라 및 배포 </summary>  
+    <ul>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    </ul>
+    </details>
+    <details>  
+    <summary>4. 라이브러리 없이 Canvas 구현하기 </summary>  
+    <ul>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    </ul>
+    </details>
+    <details>  
+    <summary>5. 동기화를 위해 CRDT 적용하기 </summary>  
+    <ul>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    </ul>
+    </details>
+    <details>  
+    <summary>6. FE 컴포넌트 디자인 & 설계 </summary>  
+    <ul>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    </ul>
+    </details>
 </section>
 
 <section>
