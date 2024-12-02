@@ -1,5 +1,3 @@
-# 효율적인 UI 컴포넌트 스타일링: Tailwind CSS + `cn.ts`
-
 프론트엔드 개발에서는 **비즈니스 로직과 UI를 분리해 재사용 가능하고 유연한 컴포넌트를 설계하는 동시에** **UI 부분**에서의 **일관된 디자인 시스템을 효율적으로 구현하고 관리**하는 것이 핵심 과제가 될 수 있습니다. 그래서 [`좋은 컴포넌트란 무엇인가? + Headless Pattern`](https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%A2%8B%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%3F---Headless-Pattern)에서 살펴본 것처럼 Headless 패턴을 따르는 경우가 더러 있습니다.
 
 이런 경우는 동적인 UI를 구현하기 위해 Emotion 같은 라이브러리를 사용하는게 일반적이지만, 우리는 빠른 퍼블리싱 구축을 위해 **Tailwind CSS**를 선택했습니다. 
