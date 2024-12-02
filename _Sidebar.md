@@ -1,0 +1,124 @@
+<h1>😎 웨베베베벱</h1>
+<ul>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/팀-소개">팀 소개</a></li>
+    <li><a href="https://www.figma.com/board/LkLgMK4wzJEmiL4sP925ze">아이스브레이킹</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f8012b6c0f9aa5de5343d">갤러리</a></li>
+</ul>
+
+<h2>👮🏻 팀 규칙</h2>
+<ul>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/그라운드-룰">그라운드 룰</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/깃허브-컨벤션">깃허브 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/코드-컨벤션">코드 컨벤션</a></li>
+</ul>
+
+<h2>💻 프로젝트</h2>
+<ul>
+    <li><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10">기획서</a></li>
+    <li><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo">와이어프레임 & 디자인</a></li>
+    <li><a href="https://github.com/orgs/boostcampwm-2024/projects/212">백로그</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/기술-스택">기술 스택 & 아키텍처</a></li>
+</ul>
+
+<h2>🪵 웨베벱 기술로그</h2>
+<details>  
+<summary>1. 개발 환경 세팅 및 프로젝트 문서화</summary>  
+<ul>
+    <li><a href="https://inquisitive-beret-c36.notion.site/Storybook-PR-Preview-f85e88b9a63745d480d5fcdf1c9b8a0e">Storybook PR Preview 및 배포하기</a></li>
+</ul>
+</details>
+
+<details>  
+<summary>2. 실시간 통신</summary>  
+<ul>
+    <li><a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">WebRTC에 대하여</a></li>
+    <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
+    <li><a href="https://www.notion.so/WebRTC-1-1-1-Mesh-d12ee68450f446169c07093c6110e5ac">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
+    <li><a href="https://www.notion.so/WebRTC-2-1-N-Mesh-9b97474b02d74525b0ae34c6c072f08e">WebRTC 실습 (2) : 1:N Mesh 방식</a></li>
+</ul>
+</details>
+
+<details>  
+<summary>3. 인프라 및 배포</summary>  
+<ul>
+    <li><a href="https://www.notion.so/1-fc69ec2eaa8a459d8a813b1195586dc5">인프라 실습(1) : 인스턴스 생성</a></li>
+    <li><a href="https://www.notion.so/2-60696192ca2c4e518d560405ed0faff5">인프라 실습(2) : 도커 없이 배포하기</a></li>
+    <li><a href="https://www.notion.so/3-CI-CD-70aaf8ff6bbb4068a60649aa0c8c1d81">인프라 실습(3) : 도커 없이 배포하기 + CI/CD</a></li>
+    <li><a href="https://www.notion.so/4-CI-CD-3a74c5116c2b45698b4eed53d009c961">인프라 실습(4) : 도커로 배포하기 + CI/CD</a></li>
+    <li><a href="https://www.notion.so/5-d4ee27ebb83e4476bce438ce765e2ef4">인프라 실습(5): 실제 프로젝트에 적용해보기</a></li>
+</ul>
+</details>
+
+<details>  
+<summary>4. 라이브러리 없이 Canvas 구현하기</summary>  
+<ul>
+    <li><a href="https://www.notion.so/Canvas-85ced3a737d749439253084021ef45e4">Canvas 마스터클래스</a></li>
+    <li><a href="https://www.notion.so/canvas-4e4543e52e8d4d10a4c63a01f04b4a2a">Canvas 기본 기능 주요 이슈 및 해결</a></li>
+    <li><a href="https://www.notion.so/8017f607880c496ea12ba4c73f4c0ffa">보간법 적용 및 커서 보정</a></li>
+    <li><a href="https://www.notion.so/Canvas-Undo-Redo-path-c4e75bedebbf43bbb005b63c53402ea3">Canvas Undo, Redo 구현 - path 단위 관리</a></li>
+    <li><a href="https://www.notion.so/requestAnimationFrame-throttle-offscreenCanvas-3a03d5546aa74e47b6362098fc0e3bc1">캔버스 성능 최적화 시도</a></li>
+</ul>
+</details>
+
+<details>  
+<summary>5. 캔버스 동기화를 위해 CRDT 적용하기</summary>  
+<ul>
+    <li><a href="https://inquisitive-beret-c36.notion.site/CRDT-Last-Write-Wins-3ff9117642d64ac3b599448d50e56c09">CRDT (Last-Write-Wins)</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/8e3450261f5a425ba9b7198728c1b07f">브라우저 환경 테스트 툴 비교하기</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/Playwright-6d126b266dac4607a0d5b51dc7f51312">Playwright 테스트 코드 작성하기</a></li>
+</ul>
+</details>
+
+<details>  
+<summary>6. FE 컴포넌트 디자인 & 설계</summary>  
+<ul>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/좋은-컴포넌트란-무엇인가">좋은 컴포넌트란 무엇인가? + Headless Pattern</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/UI-Tailwind-CSS-cn-ts-b173f945bf824cb3999f18c1e6827232">효율적인 UI 컴포넌트 스타일링</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/Tailwind-CSS-UI-7c288833010e475e96e9ba09e270b45d">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/1-928b5203c36944b5bb65f81f3294f3dc">웹 접근성</a></li>
+    <li><a href="https://www.notion.so/zustand-a3f6020305e44aff91d9d51674af99cd">zustand 기본부터 기초 사용 까지</a></li>
+    <li><a href="https://www.notion.so/tailwind-36f799fc275e4f6fa703f3ae0d078efe">tailwind 기초 학습</a></li>
+    <li><a href="https://www.notion.so/filter-0f9141148f2e4ffeb47b6f0b9dac41fc">svg filter 스터디 (미사용)</a></li>
+</ul>
+</details>
+
+<h2>🪄 데모 공유</h2>
+<ul>
+    <li><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10">1주차 기술 공유</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/2-13055cd93d4f8139ac34ec52f9dce48a">2주차 데모 데이</a></li>
+    <li><a href="https://www.miricanvas.com/v/13wqa8o">3주차 데모 데이</a></li>
+    <li><a href="https://www.miricanvas.com/v/13xvltu">4주차 데모 데이</a></li>
+    <li><a href="https://www.miricanvas.com/v/13z0xu0">5주차 데모 데이</a></li>
+</ul>
+
+<h2>🔄 스프린트 기록</h2>
+<ul>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-01-주간-계획">WEEK 01 주간 계획</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-01-데일리-스크럼">WEEK 01 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-01-주간-회고">WEEK 01 주간 회고</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-02-주간-계획">WEEK 02 주간 계획</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-02-데일리-스크럼">WEEK 02 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-02-주간-회고">WEEK 02 주간 회고</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-03-주간-계획">WEEK 03 주간 계획</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-03-데일리-스크럼">WEEK 03 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-03-주간-회고">WEEK 03 주간 회고</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-04-주간-계획">WEEK 04 주간 계획</a></li>
+    <li>WEEK 04 데일리 스크럼</li>
+    <li>WEEK 04 주간 회고</li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-05-주간-계획">WEEK 05 주간 계획</a></li>
+    <li>WEEK 05 데일리 스크럼</li>
+    <li>WEEK 05 주간 회고</li>
+</ul>
+
+<h2>📗 회의록</h2>
+<ul>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.24-스몰톡-&-브레인스토밍">10.24 스몰톡 & 브레인스토밍</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.28-주제-&-컨벤션-결정">10.28 주제 & 컨벤션 결정</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.29-주제-&-요구사항-작성">10.29 주제 & 요구사항 작성</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.30-기획-정리-및-와이어프레임-작성">10.30 기획 정리 및 와이어프레임 작성</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.31-디자인-&-기술-선정">10.31 디자인 & 기술 선정</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/11.04-2주차-주간-계획-수립">11.04 2주차 주간 계획 수립</a></li>
+    <li>11.05 프로덕트 백로그 설정</li>
+    <li>11.11 3주차 주간 계획 수립</li>
+    <li>11.18 4주차 주간 계획 수립</li>
+</ul>
