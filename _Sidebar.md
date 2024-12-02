@@ -68,7 +68,7 @@
     <summary>5. 동기화를 위해 CRDT 적용하기 </summary>  
     <ul>
     <li><a href=""></a></li>
-    <li><a href=""></a></li>
+    <li><a href="https://www.notion.so/IOS-7-LWW-02db585deca24753bd1c9eef1161b4a2?pvs=4">IOS 7계층 & LWW 알고리즘 학습</a></li>
     </ul>
     </details>
     <details>  
@@ -78,6 +78,9 @@
     <li><a href="https://inquisitive-beret-c36.notion.site/UI-Tailwind-CSS-cn-ts-b173f945bf824cb3999f18c1e6827232?pvs=4">효율적인 UI 컴포넌트 스타일링: Tailwind CSS + cn.ts </a></li>
     <li><a href="https://inquisitive-beret-c36.notion.site/Tailwind-CSS-UI-7c288833010e475e96e9ba09e270b45d?pvs=4">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
     <li><a href="https://inquisitive-beret-c36.notion.site/1-928b5203c36944b5bb65f81f3294f3dc?pvs=4">웹 접근성</a></li>
+<li><a href="https://www.notion.so/zustand-a3f6020305e44aff91d9d51674af99cd?pvs=4">zustand 기본부터 기초 사용 까지</a></li>
+<li><a href="https://www.notion.so/tailwind-36f799fc275e4f6fa703f3ae0d078efe?pvs=4">tailwind 기초 학습</a></li>
+<li><a href="https://www.notion.so/filter-0f9141148f2e4ffeb47b6f0b9dac41fc?pvs=4"><filter> 스터디 (미사용) </a></li>
     </ul>
     </details>
 </section>
