@@ -32,7 +32,7 @@
     <summary>1. 개발 환경 세팅 및 프로젝트 문서화</summary>  
     <ul>
     <li><a href=""></a></li>
-    <li><a href=""></a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/Storybook-PR-Preview-f85e88b9a63745d480d5fcdf1c9b8a0e?pvs=4">Storybook PR Preview 및 배포하기</a></li>
     </ul>
     </details>
     <details>  
@@ -70,8 +70,10 @@
     <details>  
     <summary>6. FE 컴포넌트 디자인 & 설계 </summary>  
     <ul>
-    <li><a href=""></a></li>
-    <li><a href=""></a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/Headless-Pattern-f85f050b4b424d949b9cdeb5fba43584?pvs=4">좋은 컴포넌트란 무엇인가? + Headless Pattern</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/UI-Tailwind-CSS-cn-ts-b173f945bf824cb3999f18c1e6827232?pvs=4">효율적인 UI 컴포넌트 스타일링: Tailwind CSS + cn.ts </a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/Tailwind-CSS-UI-7c288833010e475e96e9ba09e270b45d?pvs=4">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/1-928b5203c36944b5bb65f81f3294f3dc?pvs=4">웹 접근성</a></li>
     </ul>
     </details>
 </section>
