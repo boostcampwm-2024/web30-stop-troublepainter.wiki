@@ -37,6 +37,7 @@
     <details>  
     <summary>2. 실시간 드로잉 게임을 위한 실시간 통신 구축기</summary>  
     <ul>
+    <li><a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">양방향 웹 통신의 진화: HTTP는 바보~</a></li>
     <li><a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">WebRTC에 대하여</a></li>
     <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
     <li><a href="https://www.notion.so/WebRTC-1-1-1-Mesh-d12ee68450f446169c07093c6110e5ac">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
