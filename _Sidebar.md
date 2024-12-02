@@ -51,6 +51,7 @@
     <li><a href="https://www.notion.so/2-60696192ca2c4e518d560405ed0faff5">인프라 실습(2) : 도커 없이 배포하기</a></li>
     <li><a href="https://www.notion.so/3-CI-CD-70aaf8ff6bbb4068a60649aa0c8c1d81">인프라 실습(3) : 도커 없이 배포하기 + CI/CD</a></li>
     <li><a href="https://www.notion.so/4-CI-CD-3a74c5116c2b45698b4eed53d009c961">인프라 실습(4) : 도커로 배포하기 + CI/CD</a></li>
+    <li><a href="https://www.notion.so/5-d4ee27ebb83e4476bce438ce765e2ef4">인프라 실습(5): 실제 프로젝트에 적용해보기</a></li>
     </ul>
     </details>
     <details>  
