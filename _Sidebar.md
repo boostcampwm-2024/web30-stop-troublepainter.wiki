@@ -31,7 +31,7 @@
 <details>  
 <summary>2. 실시간 통신</summary>  
 <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%96%91%EB%B0%A9%ED%96%A5-%EC%9B%B9-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%A7%84%ED%99%94:-HTTP%EB%8A%94-%EB%B0%94%EB%B3%B4~">🪵 양방향 웹 통신의 진화: HTTP는 바보~</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%96%91%EB%B0%A9%ED%96%A5-%EC%9B%B9-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%A7%84%ED%99%94:-HTTP%EB%8A%94-%EB%B0%94%EB%B3%B4~">양방향 웹 통신의 진화: HTTP는 바보~</a></li>
     <li><a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">WebRTC에 대하여</a></li>
     <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
     <li><a href="https://www.notion.so/WebRTC-1-1-1-Mesh-d12ee68450f446169c07093c6110e5ac">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
