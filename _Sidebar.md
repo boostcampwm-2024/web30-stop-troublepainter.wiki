@@ -57,8 +57,11 @@
     <details>  
     <summary>4. 라이브러리 없이 Canvas 구현하기 </summary>  
     <ul>
-    <li><a href=""></a></li>
-    <li><a href=""></a></li>
+<li><a href="https://www.notion.so/Canvas-85ced3a737d749439253084021ef45e4?pvs=4">Canvas 마스터클래스</a></li>
+<li><a href="https://www.notion.so/canvas-4e4543e52e8d4d10a4c63a01f04b4a2a?pvs=4">canvas 기본 기능 주요 이슈 및 해결</a></li>
+<li><a href="https://www.notion.so/8017f607880c496ea12ba4c73f4c0ffa?pvs=4">보간법 적용 및 커서 보정</a></li>
+<li><a href="https://www.notion.so/Canvas-Undo-Redo-path-c4e75bedebbf43bbb005b63c53402ea3?pvs=4">Canvas Undo, Redo 구현 - path 단위 관리</a></li>
+<li><a href="https://www.notion.so/requestAnimationFrame-throttle-offscreenCanvas-3a03d5546aa74e47b6362098fc0e3bc1?pvs=4">캔버스 성능 최적화 시도 - requestAnimationFrame, throttle, offscreenCanvas</a></li>
     </ul>
     </details>
     <details>  
