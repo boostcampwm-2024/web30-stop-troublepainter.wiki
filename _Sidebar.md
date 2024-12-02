@@ -1,15 +1,15 @@
 <h1>😎 웨베베베벱</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-%ED%8C%80-%EC%86%8C%EA%B0%9C">팀 소개</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-팀-소개">팀 소개</a></li>
     <li><a href="https://www.figma.com/board/LkLgMK4wzJEmiL4sP925ze">아이스브레이킹</a></li>
     <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f8012b6c0f9aa5de5343d">갤러리</a></li>
 </ul>
 
 <h2>👮🏻 팀 규칙</h2>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/그라운드-룰">그라운드 룰</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/깃허브-컨벤션">깃허브 컨벤션</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/코드-컨벤션">코드 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%91%AE%F0%9F%8F%BB-그라운드-룰">그라운드 룰</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%91%AE%F0%9F%8F%BB-깃허브-컨벤션">깃허브 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%91%AE%F0%9F%8F%BB-코드-컨벤션">코드 컨벤션</a></li>
 </ul>
 
 <h2>💻 프로젝트</h2>
@@ -17,7 +17,7 @@
     <li><a href="https://inquisitive-beret-c36.notion.site/1-13055cd93d4f8135bd3ece6dc18b6a10">기획서</a></li>
     <li><a href="https://www.figma.com/design/Gl1naj84mDIWkG7IHZoVpo">와이어프레임 & 디자인</a></li>
     <li><a href="https://github.com/orgs/boostcampwm-2024/projects/212">백로그</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/기술-스택">기술 스택 & 아키텍처</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/💻-기술-스택-&-아키텍처">기술 스택 & 아키텍처</a></li>
 </ul>
 
 <h2>🪵 웨베벱 기술로그</h2>
@@ -94,31 +94,31 @@
 
 <h2>🔄 스프린트 기록</h2>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-01-주간-계획">WEEK 01 주간 계획</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-01-데일리-스크럼">WEEK 01 데일리 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-01-주간-회고">WEEK 01 주간 회고</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-02-주간-계획">WEEK 02 주간 계획</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-02-데일리-스크럼">WEEK 02 데일리 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-02-주간-회고">WEEK 02 주간 회고</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-03-주간-계획">WEEK 03 주간 계획</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-03-데일리-스크럼">WEEK 03 데일리 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-03-주간-회고">WEEK 03 주간 회고</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-04-주간-계획">WEEK 04 주간 계획</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-주간-계획">WEEK 01 주간 계획</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-데일리-스크럼">WEEK 01 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-주간-회고">WEEK 01 주간 회고</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-02-주간-계획">WEEK 02 주간 계획</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-02-데일리-스크럼">WEEK 02 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-02-주간-회고">WEEK 02 주간 회고</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-주간-계획">WEEK 03 주간 계획</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-데일리-스크럼">WEEK 03 데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-주간-회고">WEEK 03 주간 회고</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-04-주간-계획">WEEK 04 주간 계획</a></li>
     <li>WEEK 04 데일리 스크럼</li>
     <li>WEEK 04 주간 회고</li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/WEEK-05-주간-계획">WEEK 05 주간 계획</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-05-주간-계획">WEEK 05 주간 계획</a></li>
     <li>WEEK 05 데일리 스크럼</li>
     <li>WEEK 05 주간 회고</li>
 </ul>
 
 <h2>📗 회의록</h2>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.24-스몰톡-&-브레인스토밍">10.24 스몰톡 & 브레인스토밍</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.28-주제-&-컨벤션-결정">10.28 주제 & 컨벤션 결정</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.29-주제-&-요구사항-작성">10.29 주제 & 요구사항 작성</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.30-기획-정리-및-와이어프레임-작성">10.30 기획 정리 및 와이어프레임 작성</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/10.31-디자인-&-기술-선정">10.31 디자인 & 기술 선정</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/11.04-2주차-주간-계획-수립">11.04 2주차 주간 계획 수립</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.24-스몰톡-&-브레인스토밍">10.24 스몰톡 & 브레인스토밍</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.28-주제-&-컨벤션-결정">10.28 주제 & 컨벤션 결정</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.29-주제-&-요구사항-작성">10.29 주제 & 요구사항 작성</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.30-기획-정리-및-와이어프레임-작성">10.30 기획 정리 및 와이어프레임 작성</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.31-디자인-&-기술-선정">10.31 디자인 & 기술 선정</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.04-2주차-주간-계획-수립">11.04 2주차 주간 계획 수립</a></li>
     <li>11.05 프로덕트 백로그 설정</li>
     <li>11.11 3주차 주간 계획 수립</li>
     <li>11.18 4주차 주간 계획 수립</li>
