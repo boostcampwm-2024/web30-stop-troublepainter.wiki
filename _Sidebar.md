@@ -1,6 +1,6 @@
 <h1>😎 웨베베베벱</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/팀-소개">팀 소개</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-%ED%8C%80-%EC%86%8C%EA%B0%9C">팀 소개</a></li>
     <li><a href="https://www.figma.com/board/LkLgMK4wzJEmiL4sP925ze">아이스브레이킹</a></li>
     <li><a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f8012b6c0f9aa5de5343d">갤러리</a></li>
 </ul>
