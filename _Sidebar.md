@@ -75,8 +75,8 @@
     <summary>6. FE 컴포넌트 디자인 & 설계 </summary>  
     <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%A2%8B%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%3F---Headless-Pattern">좋은 컴포넌트란 무엇인가? + Headless Pattern</a></li>
-    <li><a href="https://inquisitive-beret-c36.notion.site/UI-Tailwind-CSS-cn-ts-b173f945bf824cb3999f18c1e6827232?pvs=4">효율적인 UI 컴포넌트 스타일링: Tailwind CSS + cn.ts </a></li>
-    <li><a href="https://inquisitive-beret-c36.notion.site/Tailwind-CSS-UI-7c288833010e475e96e9ba09e270b45d?pvs=4">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81:-Tailwind-CSS---cn.ts">효율적인 UI 컴포넌트 스타일링: Tailwind CSS + cn.ts </a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-Tailwind-CSS%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B0%8F-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%B8%ED%8C%85">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
     <li><a href="https://inquisitive-beret-c36.notion.site/1-928b5203c36944b5bb65f81f3294f3dc?pvs=4">웹 접근성</a></li>
 <li><a href="https://www.notion.so/zustand-a3f6020305e44aff91d9d51674af99cd?pvs=4">zustand 기본부터 기초 사용 까지</a></li>
 <li><a href="https://www.notion.so/tailwind-36f799fc275e4f6fa703f3ae0d078efe?pvs=4">tailwind 기초 학습</a></li>
