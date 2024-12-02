@@ -31,7 +31,6 @@
     <details>  
     <summary>1. 개발 환경 세팅 및 프로젝트 문서화</summary>  
     <ul>
-    <li><a href=""></a></li>
     <li><a href="https://inquisitive-beret-c36.notion.site/Storybook-PR-Preview-f85e88b9a63745d480d5fcdf1c9b8a0e?pvs=4">Storybook PR Preview 및 배포하기</a></li>
     </ul>
     </details>
@@ -58,17 +57,18 @@
     <summary>4. 라이브러리 없이 Canvas 구현하기 </summary>  
     <ul>
 <li><a href="https://www.notion.so/Canvas-85ced3a737d749439253084021ef45e4?pvs=4">Canvas 마스터클래스</a></li>
-<li><a href="https://www.notion.so/canvas-4e4543e52e8d4d10a4c63a01f04b4a2a?pvs=4">canvas 기본 기능 주요 이슈 및 해결</a></li>
+<li><a href="https://www.notion.so/canvas-4e4543e52e8d4d10a4c63a01f04b4a2a?pvs=4">Canvas 기본 기능 주요 이슈 및 해결</a></li>
 <li><a href="https://www.notion.so/8017f607880c496ea12ba4c73f4c0ffa?pvs=4">보간법 적용 및 커서 보정</a></li>
 <li><a href="https://www.notion.so/Canvas-Undo-Redo-path-c4e75bedebbf43bbb005b63c53402ea3?pvs=4">Canvas Undo, Redo 구현 - path 단위 관리</a></li>
 <li><a href="https://www.notion.so/requestAnimationFrame-throttle-offscreenCanvas-3a03d5546aa74e47b6362098fc0e3bc1?pvs=4">캔버스 성능 최적화 시도 - requestAnimationFrame, throttle, offscreenCanvas</a></li>
     </ul>
     </details>
     <details>  
-    <summary>5. 동기화를 위해 CRDT 적용하기 </summary>  
+    <summary>5. 캔버스 동기화를 위해 CRDT 적용하기 </summary>  
     <ul>
-    <li><a href=""></a></li>
-    <li><a href="https://www.notion.so/IOS-7-LWW-02db585deca24753bd1c9eef1161b4a2?pvs=4">IOS 7계층 & LWW 알고리즘 학습</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/CRDT-Last-Write-Wins-3ff9117642d64ac3b599448d50e56c09?pvs=4">CRDT (Last-Write-Wins)</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/8e3450261f5a425ba9b7198728c1b07f?pvs=4">브라우저 환경 테스트 툴 비교하기</a></li>
+    <li><a href="https://inquisitive-beret-c36.notion.site/Playwright-6d126b266dac4607a0d5b51dc7f51312?pvs=4">Playwright 테스트 코드 작성하기</a></li>
     </ul>
     </details>
     <details>  
@@ -92,6 +92,7 @@
         <li><a href="https://inquisitive-beret-c36.notion.site/2-13055cd93d4f8139ac34ec52f9dce48a?pvs=4">2주차 데모 데이</a></li>
         <li><a href="https://www.miricanvas.com/v/13wqa8o">3주차 데모 데이</a></li>
         <li><a href="https://www.miricanvas.com/v/13xvltu">4주차 데모 데이</a></li>
+        <li><a href="https://www.miricanvas.com/v/13z0xu0">5주차 데모 데이</a></li>
     </ul>
 </section>
 
