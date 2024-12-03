@@ -94,7 +94,7 @@
 
 <h2>🔄 스프린트 기록</h2>
 <details>  
-<summary>WEEK 01</summary>  
+<summary>WEEK 01</summary>
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-주간-계획">WEEK 01 주간 계획</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-데일리-스크럼">WEEK 01 데일리 스크럼</a></li>
