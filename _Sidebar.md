@@ -115,7 +115,7 @@
 </ul>
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-05-주간-계획">WEEK 05 주간 계획</a></li>
-    <li>WEEK 05 데일리 스크럼</li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">WEEK 05 데일리 스크럼</a></li>
     <li>WEEK 05 주간 회고</li>
 </ul>
 <ul>
