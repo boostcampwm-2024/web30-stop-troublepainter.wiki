@@ -21,34 +21,24 @@
 </ul>
 
 <h2>🪵 웨베벱 기술로그</h2>
-<details>  
-<summary>1. 개발 환경 세팅 및 프로젝트 문서화</summary>  
-<ul>
-    <li><a href="https://inquisitive-beret-c36.notion.site/Storybook-PR-Preview-f85e88b9a63745d480d5fcdf1c9b8a0e">Storybook PR Preview 및 배포하기</a></li>
-</ul>
-</details>
+<ul>  
+<li>1. 개발 환경 세팅 및 프로젝트 문서화</li>
+<a href="https://inquisitive-beret-c36.notion.site/Storybook-PR-Preview-f85e88b9a63745d480d5fcdf1c9b8a0e">Storybook PR Preview 및 배포하기</a>
 
-<details>  
-<summary>2. 실시간 통신</summary>  
-<ul>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%96%91%EB%B0%A9%ED%96%A5-%EC%9B%B9-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%A7%84%ED%99%94:-HTTP%EB%8A%94-%EB%B0%94%EB%B3%B4~">양방향 웹 통신의 진화: HTTP는 바보~</a></li>
-    <li><a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">WebRTC에 대하여</a></li>
-    <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
-    <li><a href="https://www.notion.so/WebRTC-1-1-1-Mesh-d12ee68450f446169c07093c6110e5ac">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
-    <li><a href="https://www.notion.so/WebRTC-2-1-N-Mesh-9b97474b02d74525b0ae34c6c072f08e">WebRTC 실습 (2) : 1:N Mesh 방식</a></li>
-</ul>
-</details>
+<li>2. 실시간 통신</li>
+<a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%96%91%EB%B0%A9%ED%96%A5-%EC%9B%B9-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%A7%84%ED%99%94:-HTTP%EB%8A%94-%EB%B0%94%EB%B3%B4~">양방향 웹 통신의 진화: HTTP는 바보~</a><br>
+    <a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">WebRTC에 대하여</a><br>
+    <a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a><br>
+    <a href="https://www.notion.so/WebRTC-1-1-1-Mesh-d12ee68450f446169c07093c6110e5ac">WebRTC 실습 (1) : 1:1 Mesh 방식</a><br>
+    <a href="https://www.notion.so/WebRTC-2-1-N-Mesh-9b97474b02d74525b0ae34c6c072f08e">WebRTC 실습 (2) : 1:N Mesh 방식</a><br>
 
-<details>  
-<summary>3. 인프라 및 배포</summary>  
-<ul>
-    <li><a href="https://www.notion.so/1-fc69ec2eaa8a459d8a813b1195586dc5">인프라 실습(1) : 인스턴스 생성</a></li>
-    <li><a href="https://www.notion.so/2-60696192ca2c4e518d560405ed0faff5">인프라 실습(2) : 도커 없이 배포하기</a></li>
-    <li><a href="https://www.notion.so/3-CI-CD-70aaf8ff6bbb4068a60649aa0c8c1d81">인프라 실습(3) : 도커 없이 배포하기 + CI/CD</a></li>
-    <li><a href="https://www.notion.so/4-CI-CD-3a74c5116c2b45698b4eed53d009c961">인프라 실습(4) : 도커로 배포하기 + CI/CD</a></li>
-    <li><a href="https://www.notion.so/5-d4ee27ebb83e4476bce438ce765e2ef4">인프라 실습(5): 실제 프로젝트에 적용해보기</a></li>
-</ul>
-</details>
+
+<li>3. 인프라 및 배포</li>  
+    <a href="https://www.notion.so/1-fc69ec2eaa8a459d8a813b1195586dc5">인프라 실습(1) : 인스턴스 생성</a><br>
+    <a href="https://www.notion.so/2-60696192ca2c4e518d560405ed0faff5">인프라 실습(2) : 도커 없이 배포하기</a><br>
+    <a href="https://www.notion.so/3-CI-CD-70aaf8ff6bbb4068a60649aa0c8c1d81">인프라 실습(3) : 도커 없이 배포하기 + CI/CD</a><br>
+    <a href="https://www.notion.so/4-CI-CD-3a74c5116c2b45698b4eed53d009c961">인프라 실습(4) : 도커로 배포하기 + CI/CD</a><br>
+    <a href="https://www.notion.so/5-d4ee27ebb83e4476bce438ce765e2ef4">인프라 실습(5): 실제 프로젝트에 적용해보기</a><br>
 
 <details>  
 <summary>4. 라이브러리 없이 Canvas 구현하기</summary>  
