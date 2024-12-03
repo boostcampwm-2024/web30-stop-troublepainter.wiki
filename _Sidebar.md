@@ -37,6 +37,8 @@
       <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
       <li><a href="https://www.notion.so/WebRTC-1-1-1-Mesh-d12ee68450f446169c07093c6110e5ac">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
       <li><a href="https://www.notion.so/WebRTC-2-1-N-Mesh-9b97474b02d74525b0ae34c6c072f08e">WebRTC 실습 (2) : 1:N Mesh 방식</a></li>
+      <li><a href="https://www.notion.so/WebRTC-Websocket-697dc8056504425dbe76017882f101e7">WebRTC에서 Websocket으로</a></li>
+      <li><a href="https://www.notion.so/WebSocket-5c614b2a97d94d789034a2d45b5135df">WebSocket 서버</a></li>
     </ul>
   </li>
 
