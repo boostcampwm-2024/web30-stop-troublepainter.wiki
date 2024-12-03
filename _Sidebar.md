@@ -119,7 +119,7 @@
     <li>WEEK 05 주간 회고</li>
 </ul>
 <ul>
-    <li><a href="">WEEK 06 주간 계획</a></li>
+    <li>WEEK 06 주간 계획</li>
     <li>WEEK 06 데일리 스크럼</li>
     <li>WEEK 06 주간 회고</li>
 </ul>
