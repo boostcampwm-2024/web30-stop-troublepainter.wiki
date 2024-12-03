@@ -102,7 +102,6 @@
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-주간-회고">WEEK 01 주간 회고</a></li>
 </ul>
 </details></li>
-
 <li><details>  
 <summary>WEEK 02</summary>  
 <ul>
@@ -111,7 +110,6 @@
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-02-주간-회고">WEEK 02 주간 회고</a></li>
 </ul>
 </details></li>
-
 <li><details>  
 <summary>WEEK 03</summary>  
 <ul>
@@ -120,7 +118,6 @@
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-주간-회고">WEEK 03 주간 회고</a></li>
 </ul>
 </details></li>
-
 <li><details>  
 <summary>WEEK 04</summary>  
 <ul>
@@ -129,7 +126,6 @@
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-04-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">WEEK 04 주간 회고</a></li>
 </ul>
 </details></li>
-
 <li><details>  
 <summary>WEEK 05</summary>  
 <ul>
@@ -138,7 +134,6 @@
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-05-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">WEEK 05 주간 회고</a></li>
 </ul>
 </details></li>
-
 <li><details>  
 <summary>WEEK 06</summary>  
 <ul>
