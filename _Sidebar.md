@@ -158,5 +158,5 @@
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.04-2주차-주간-계획-수립">11.04 2주차 주간 계획 수립</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.05-%ED%94%84%EB%A1%9C%EB%8D%95%ED%8A%B8-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%84%A4%EC%A0%95">11.05 프로덕트 백로그 설정</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.11-3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">11.11 3주차 주간 계획 수립</a></li>
-    <li>11.18 4주차 주간 계획 수립</li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.18-4%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD">11.18 4주차 주간 계획 수립</a></li>
 </ul>
