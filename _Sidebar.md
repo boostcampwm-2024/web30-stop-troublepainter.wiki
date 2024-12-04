@@ -156,7 +156,7 @@
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.30-기획-정리-및-와이어프레임-작성">10.30 기획 정리 및 와이어프레임 작성</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-10.31-디자인-&-기술-선정">10.31 디자인 & 기술 선정</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.04-2주차-주간-계획-수립">11.04 2주차 주간 계획 수립</a></li>
-    <li>11.05 프로덕트 백로그 설정</li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%93%97-11.05-%ED%94%84%EB%A1%9C%EB%8D%95%ED%8A%B8-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%84%A4%EC%A0%95">11.05 프로덕트 백로그 설정</a></li>
     <li>11.11 3주차 주간 계획 수립</li>
     <li>11.18 4주차 주간 계획 수립</li>
 </ul>
