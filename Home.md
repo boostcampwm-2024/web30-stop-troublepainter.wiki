@@ -46,7 +46,7 @@
 
 ### [좋은 컴포넌트](https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/6.-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EB%B6%80%ED%84%B0-%EB%AC%B8%EC%84%9C%ED%99%94%EA%B9%8C%EC%A7%80,-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B0%9C%EB%B0%9C%EB%B2%95)
 
-저희 팀은 재사용성, 유연성, 일관된 디자인을 핵심 가치로, UI와 로직을 분리하는 `Headless Pattern`과 Tailwind CSS의 다양한 도구들(`clsx`, `tailwind-merge`, `cva`)을 도입했습니다. 나아가 컴포넌트의 독립적인 개발과 문서화를 위해 `Storybook`을 도입하고 PR마다 자동 배포되는 환경을 구축하여 효율적인 팀 협업을 달성했습니다.
+저희 팀은 재사용성, 유연성, 일관된 디자인을 핵심 가치로, UI와 로직을 분리하는 `Headless Pattern`과 Tailwind CSS의 최적화 도구들을 도입했습니다. 특히 조건부 스타일링을 위한 `clsx`, 클래스 충돌 해결을 위한 `tailwind-merge`, 타입 안전한 컴포넌트 변형 관리를 위한 `class-variance-authority(cva)`를 활용하여 견고한 컴포넌트 아키텍처를 구축했습니다.
 
 <br/>
 
