@@ -47,7 +47,7 @@
     <b>1. 개발 환경 세팅 및 프로젝트 문서화</b>
     <ul>
       <li>
-        <a href="https://inquisitive-beret-c36.notion.site/Storybook-PR-Preview-f85e88b9a63745d480d5fcdf1c9b8a0e"
+        <a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-1.-Storybook-PR-Preview-%EB%B0%8F-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0"
           >Storybook PR Preview 및 배포하기</a
         >
       </li>
