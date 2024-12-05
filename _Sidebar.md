@@ -29,6 +29,8 @@
     </ul>
   </li>
 
+<br>
+
   <li>
     <b>2. 실시간 통신</b>
     <ul>
@@ -44,6 +46,8 @@
     </ul>
   </li>
 
+<br>
+
   <li>
     <b>3. 인프라 및 배포</b>
     <ul>
@@ -54,6 +58,8 @@
       <li><a href="https://www.notion.so/5-d4ee27ebb83e4476bce438ce765e2ef4">인프라 실습(5): 실제 프로젝트에 적용해보기</a></li>
     </ul>
   </li>
+
+<br>
 
   <li>
     <b>4. 라이브러리 없이 Canvas 구현하기</b>
@@ -66,6 +72,8 @@
     </ul>
   </li>
 
+<br>
+
   <li>
     <b>5. 캔버스 동기화를 위한 수제 CRDT 구현기</b>
     <ul>
@@ -74,6 +82,8 @@
       <li><a href="https://inquisitive-beret-c36.notion.site/Playwright-6d126b266dac4607a0d5b51dc7f51312">Playwright 테스트 코드 작성하기</a></li>
     </ul>
   </li>
+
+<br>
 
   <li>
     <b>6. 디자인 시스템부터 문서화까지, 효율적인 컴포넌트 개발법</b>
