@@ -1,16 +1,10 @@
 <div align=center>
-  <img width="300" alt="logo" src="https://github.com/user-attachments/assets/ce4eeaad-0925-4eaa-a54b-7f99d56f2393">
+  <img width="1500" alt="logo" src="https://github.com/user-attachments/assets/c119a31f-2ff3-4938-990f-b382980a1a20">
 </div>
-
-<h3 align=center style="text-align: center; font-size: 1.5em">방해꾼은 못말려: 그림꾼의 역습</h3>
 
 <br>
 
 <div align=center>
-
-<p>잘 그렸나? 망쳤나? 정체를 숨긴 방해꾼이 쏘아올린 혼돈 속에서,<br>그림꾼들의 진실을 찾아내는 구경꾼들의 훈수가 시작됩니다! 🎨🕵️‍♀️</p>
-
-<br>
 
 <p align=center>
   <a href="https://inquisitive-beret-c36.notion.site/12855cd93d4f800b91bccc3ccf9d1444?pvs=74">팀 노션</a>
@@ -21,7 +15,7 @@
   &nbsp; | &nbsp; 
   <a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki">위키</a>
   <br>
-  <a href="http://troublepainter-bucket.s3-website.kr.object.ncloudstorage.com/game-match/123">배포 링크</a>
+  <a href="https://www.troublepainter.site/">배포 링크</a>
   &nbsp; | &nbsp; 
   <a href="https://boostcampwm-2024.github.io/web30-stop-troublepainter/">TypeDoc</a>
   &nbsp; | &nbsp; 
@@ -35,101 +29,56 @@
 </div>
 </div>
 
-## 주요 기능
 
-**🔗 회원가입 없이 URL 하나로 게임 시작하기!**
+## 기술적 도전과 지속적인 성장
 
-> 클릭 한 번으로 게임방이 생성되고, 복사된 URL을 공유하면 누구나 쉽게 참여할 수 있어요.
+### 서드파티 라이브러리 없이 캔버스 구현
 
-**🎨 방해꾼과 그림꾼이 실시간으로 하나의 캔버스에서 대결해요!**
+서드파티 라이브러리 없이 Canvas API를 활용하여 `색상 선택`, `스트로크 조절`, `Undo/Redo`와 같은 **드로잉 툴의 핵심 기능을 제공**하고 있습니다. 이 과정에서 Canvas API의 기본 원리부터 `보간법` 적용, `커서 보정`까지 심도 있게 학습했으며, `페인트 툴` 구현과 같은 고급 기능도 구현할 수 있었습니다.
 
-> P2P 통신과 CRDT 기반으로 서로의 붓질이 실시간으로 동기화되어 긴장감 넘치는 그리기 대결을 즐길 수 있어요.
+### 실시간 캔버스 동기화 
 
-**🖌️ 기본에 충실한 드로잉 도구! 연필 도구, 다채로운 색상 팔레트, 자유로운 선 두께 조절에 실수도 걱정 없는 Undo/Redo 기능까지!**
+`소켓 통신`과 `LWW(Last-Write-Wins) 기반 CRDT 알고리즘`을 통해 실시간 동기화를 보장하며 모든 사용자가 **동일한 캔버스 상태**를 안정적으로 공유할 수 있도록 했습니다. 이를 위해 Playwright를 활용한 CRDT 테스트까지 체계적으로 접근했습니다.
 
-> Canvas API의 기본 기능으로 완성도 높은 그리기를 지원해요.
+<br/>
 
-<br />
+## 웨베벱 컨퍼런스: 기술 공유와 성장의 장
 
-## 기술 스택
+매주 금요일마다 **일주일 동안 학습한 내용과 경험한 트러블 슈팅을 공유하는 시간**을 가졌습니다. 이 컨퍼런스는 단순한 지식 공유를 넘어 프로젝트의 기술적 완성도를 높이는 핵심 동력이 되었습니다.
 
-<div align=center>
-  <img src="https://github.com/user-attachments/assets/92d37463-6144-4353-a9ec-81087fbd1a35" width="700"/>
-</div>
+### 1-2주차: 핵심 기술 기반 다지기
 
-<table align=center>
-    <thead>
-        <tr>
-            <th>Category</th>
-            <th>Stack</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>
-                <p align=center>Common</p>
-            </td>
-            <td>
-                <img src="https://img.shields.io/badge/WebRTC-333333?logo=webrtc">
-                <img src="https://img.shields.io/badge/Prettier-F7B93E?logo=prettier&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/ESLint-4B32C3?logo=Eslint">
-                <img src="https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/.ENV-ECD53F?logo=.ENV&logoColor=ffffff">
-            </td>
-        </tr>
-        <tr>
-            <td>
-                  <p align=center>Frontend</p>
-            </td>
-            <td>
-                <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/Vite-646CFF?logo=Vite&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/React-61DAFB?logo=React&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/React_Query-FF4154?logo=reactquery&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/Zustand-443E38?logo=react&logoColor=ffffff">
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <p align=center>Backend</p>
-            </td>
-            <td>
-                <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/Node.js-114411?logo=node.js">
-                <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=ffffff">
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <p align=center>Deployment</p>
-            </td>
-            <td>
-                <img src="https://img.shields.io/badge/nginx-014532?logo=Nginx&logoColor=009639&">
-                <img src="https://img.shields.io/badge/Naver Cloud Platform-03C75A?logo=naver&logoColor=ffffff">  
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <p align=center>Collaboration</p>
-            </td>
-            <td>
-                <img src="https://img.shields.io/badge/Notion-000000?logo=Notion">
-                <img src="https://img.shields.io/badge/Figma-F24E1E?logo=Figma&logoColor=ffffff">
-                <img src="https://img.shields.io/badge/Slack-4A154B?logo=Slack&logoColor=ffffff">
-            </td>
-        </tr>
-    </tbody>
-</table>
+- CRDT의 이해와 구현 전략 (스트로크 단위 관리)
+- WebRTC 실시간 통신 구현 (1:1 및 1:N Mesh 방식 분석)
+- Canvas API 마스터클래스
+- 헤드리스 패턴과 Tailwind CSS를 활용한 효율적인 UI 구현 
 
-<br>
+### 3주차: 기술 고도화
 
+- Playwright를 활용한 CRDT 테스트 자동화
+- Storybook 도입을 통한 컴포넌트 문서화
+- 반응형 레이아웃 전략 수립 및 구현
+- 보간법 적용 및 커서 보정으로 드로잉 품질 개선
+
+### 4주차: 인프라 및 아키텍처 적용 
+
+- 단계별 인프라 구축 및 Docker 기반 CI/CD 파이프라인 구현
+- Redis를 활용한 실시간 데이터 처리
+- 싱글레포에서 모노레포로의 전환
+- 효율적인 웹소켓 연결 아키텍처 
+
+### 5주차: 프로젝트 완성도를 높이기 위한 기술
+
+- 효율적 사운드 객체 & 새로고침 방지 및 리다이렉트 구현
+- Canvas  커스터마이징 커서 & 패턴 제작 
+
+이러한 지속적인 기술 공유와 학습을 통해 프로젝트의 기술적 완성도를 높일 수 있었으며, 팀원 모두의 성장을 이끌어낼 수 있었습니다. 특히 각자의 전문 분야에서 얻은 인사이트를 공유함으로써 프로젝트 전반의 품질을 향상시킬 수 있었습니다.
+
+<br/>
 
 ## 웨베베베벱 팀 소개
 
-5명의 못말리는 FE 개발자들이 모인 팀이에요. 현재 프로젝트에서 저희는 5명 전부 풀스택을 담당합니다!
+5명의 못말리는 FE 개발자들이 모인 팀이에요! 
 
 <table align="center">
   <tr>
