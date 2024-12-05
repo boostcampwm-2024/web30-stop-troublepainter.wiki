@@ -99,7 +99,7 @@
 <summary>기술 로그 챕터 설명</summary>
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/2.-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%86%B5%EC%8B%A0">2. 실시간 통신</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/3.-%EC%9D%B8%ED%94%84%EB%9D%BC-%EB%B0%8F-CI-CD-%EC%8B%A4%EC%8A%B5">3. 인프라 및 CI CD 실습</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/3.-%EC%9D%B8%ED%94%84%EB%9D%BC-%EB%B0%8F-CI-CD">3. 인프라 및 CI/CD</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/4.-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%97%86%EC%9D%B4-Canvas-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0">4. 라이브러리 없이 Canvas 구현하기</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/5.-%EC%BA%94%EB%B2%84%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%88%98%EC%A0%9C-CRDT-%EA%B5%AC%ED%98%84%EA%B8%B0">5. 캔버스 동기화를 위한 수제 CRDT 구현기</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/6.-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EB%B6%80%ED%84%B0-%EB%AC%B8%EC%84%9C%ED%99%94%EA%B9%8C%EC%A7%80,-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B0%9C%EB%B0%9C%EB%B2%95">6. 디자인 시스템부터 문서화까지, 효율적인 컴포넌트 개발법
