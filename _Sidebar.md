@@ -93,7 +93,16 @@
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-Tailwind-CSS%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B0%8F-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%B8%ED%8C%85">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
     </ul>
   </li>
+
+  <li>
+    <b>7. 트러블 슈팅 및 성능/UX 개선</b>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EB%B0%A9%EC%A7%80%EC%99%80-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EA%B5%AC%ED%98%84:-%EA%B2%8C%EC%9E%84-%EC%9D%B4%ED%83%88-%EB%B0%A9%EC%A7%80-%EC%A0%84%EB%9E%B5">🪵 React 환경에서의 새로고침 방지와 리다이렉트 구현: 게임 이탈 방지 전략</a></li>
+    </ul>
+  </li>
+
 <br>
+
 <li>
 <details>  
 <summary>기술 로그 챕터 설명</summary>
