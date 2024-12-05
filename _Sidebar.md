@@ -49,7 +49,7 @@
 <br>
 
   <li>
-    <b>3. 인프라 및 배포</b>
+    <b>3. 인프라 및 CI/CD</b>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-3.-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%8B%A4%EC%8A%B5(1)-:-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%83%9D%EC%84%B1">인프라 실습(1) : 인스턴스 생성</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-3.-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%8B%A4%EC%8A%B5(2)-:-%EB%8F%84%EC%BB%A4-%EC%97%86%EC%9D%B4-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0">인프라 실습(2) : 도커 없이 배포하기</a></li>
