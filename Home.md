@@ -44,7 +44,7 @@
 
 `소켓 통신`과 `LWW(Last-Write-Wins) 기반 CRDT 알고리즘`을 통해 실시간 동기화를 보장하며 모든 사용자가 **동일한 캔버스 상태**를 안정적으로 공유할 수 있도록 했습니다. 이를 위해 Playwright를 활용한 CRDT 테스트까지 체계적으로 접근했습니다.
 
-### [좋은 컴포넌트](https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/6.-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EB%B6%80%ED%84%B0-%EB%AC%B8%EC%84%9C%ED%99%94%EA%B9%8C%EC%A7%80,-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B0%9C%EB%B0%9C%EB%B2%95)
+### [좋은 컴포넌트](https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/6.-%EC%A2%8B%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0)
 
 저희 팀은 재사용성, 유연성, 일관된 디자인을 핵심 가치로, UI와 로직을 분리하는 `Headless Pattern`과 Tailwind CSS의 최적화 도구들을 도입했습니다. 특히 조건부 스타일링을 위한 `clsx`, 클래스 충돌 해결을 위한 `tailwind-merge`, 타입 안전한 컴포넌트 변형 관리를 위한 `class-variance-authority(cva)`를 활용하여 **견고한 컴포넌트 아키텍처를 구축**했습니다.
 
