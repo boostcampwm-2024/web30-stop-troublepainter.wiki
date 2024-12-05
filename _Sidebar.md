@@ -23,14 +23,14 @@
 <h2>🪵 웨베벱 기술로그</h2>
 <ul>
   <li>
-    1. 개발 환경 세팅 및 프로젝트 문서화
+    <b>1. 개발 환경 세팅 및 프로젝트 문서화</b>
     <ul>
       <li><a href="https://inquisitive-beret-c36.notion.site/Storybook-PR-Preview-f85e88b9a63745d480d5fcdf1c9b8a0e">Storybook PR Preview 및 배포하기</a></li>
     </ul>
   </li>
 
   <li>
-    2. 실시간 통신
+    <b>2. 실시간 통신</b>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%96%91%EB%B0%A9%ED%96%A5-%EC%9B%B9-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%A7%84%ED%99%94:-HTTP%EB%8A%94-%EB%B0%94%EB%B3%B4~">양방향 웹 통신의 진화: HTTP는 바보~</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EA%B5%AC%ED%98%84%EA%B8%B0:-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">웹소켓 클라이언트 구현기: React 환경에서 효율적인 웹소켓 아키텍처</a></li>
@@ -45,7 +45,7 @@
   </li>
 
   <li>
-    3. 인프라 및 배포
+    <b>3. 인프라 및 배포</b>
     <ul>
       <li><a href="https://www.notion.so/1-fc69ec2eaa8a459d8a813b1195586dc5">인프라 실습(1) : 인스턴스 생성</a></li>
       <li><a href="https://www.notion.so/2-60696192ca2c4e518d560405ed0faff5">인프라 실습(2) : 도커 없이 배포하기</a></li>
@@ -56,7 +56,7 @@
   </li>
 
   <li>
-    4. 라이브러리 없이 Canvas 구현하기
+    <b>4. 라이브러리 없이 Canvas 구현하기</b>
     <ul>
       <li><a href="https://www.notion.so/Canvas-85ced3a737d749439253084021ef45e4">Canvas 마스터클래스</a></li>
       <li><a href="https://www.notion.so/canvas-4e4543e52e8d4d10a4c63a01f04b4a2a">Canvas 기본 기능 주요 이슈 및 해결</a></li>
@@ -67,7 +67,7 @@
   </li>
 
   <li>
-    5. 캔버스 동기화를 위해 CRDT 적용하기
+    <b>5. 캔버스 동기화를 위한 수제 CRDT 구현기</b>
     <ul>
       <li><a href="https://inquisitive-beret-c36.notion.site/CRDT-Last-Write-Wins-3ff9117642d64ac3b599448d50e56c09">CRDT (Last-Write-Wins)</a></li>
       <li><a href="https://inquisitive-beret-c36.notion.site/8e3450261f5a425ba9b7198728c1b07f">브라우저 환경 테스트 툴 비교하기</a></li>
@@ -76,13 +76,26 @@
   </li>
 
   <li>
-    6. FE 컴포넌트 디자인 & 설계
+    <b>6. 디자인 시스템부터 문서화까지, 효율적인 컴포넌트 개발법</b>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%A2%8B%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%3F---Headless-Pattern">좋은 컴포넌트란 무엇인가? + Headless Pattern</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81:-Tailwind-CSS---cn.ts">효율적인 UI 컴포넌트 스타일링: Tailwind CSS + cn.ts</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-Tailwind-CSS%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B0%8F-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%B8%ED%8C%85">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
     </ul>
   </li>
+<br>
+<li>
+<details>  
+<summary>기술 로그 챕터 설명</summary>
+<ul>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/2.-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%86%B5%EC%8B%A0">2. 실시간 통신</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/4.-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%97%86%EC%9D%B4-Canvas-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0">4. 라이브러리 없이 Canvas 구현하기</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/5.-%EC%BA%94%EB%B2%84%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%88%98%EC%A0%9C-CRDT-%EA%B5%AC%ED%98%84%EA%B8%B0">5. 캔버스 동기화를 위한 수제 CRDT 구현기</a></li>
+    <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-주간-회고">6. 디자인 시스템부터 문서화까지, 효율적인 컴포넌트 개발법
+</a></li>
+</ul>
+</details>
+</li>
 </ul>
 
 <h2>🪄 데모 공유</h2>
