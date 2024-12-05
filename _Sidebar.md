@@ -96,52 +96,52 @@
 
 <h2>🔄 스프린트 기록</h2>
 <ul>
-<li><details>  
+<details>  
 <summary>WEEK 01</summary>
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-주간-계획">WEEK 01 주간 계획</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-데일리-스크럼">WEEK 01 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-01-주간-회고">WEEK 01 주간 회고</a></li>
 </ul>
-</details></li>
+</details>
 
-<li><details>  
+<details>  
 <summary>WEEK 02</summary>  
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-02-주간-계획">WEEK 02 주간 계획</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-02-데일리-스크럼">WEEK 02 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-02-주간-회고">WEEK 02 주간 회고</a></li>
 </ul>
-</details></li>
+</details>
 
-<li><details>  
+<details>  
 <summary>WEEK 03</summary>  
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-주간-계획">WEEK 03 주간 계획</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-데일리-스크럼">WEEK 03 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-03-주간-회고">WEEK 03 주간 회고</a></li>
 </ul>
-</details></li>
+</details>
 
-<li><details>  
+<details>  
 <summary>WEEK 04</summary>  
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-04-주간-계획">WEEK 04 주간 계획</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">WEEK 04 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-04-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">WEEK 04 주간 회고</a></li>
 </ul>
-</details></li>
+</details>
 
-<li><details>  
+<details>  
 <summary>WEEK 05</summary>  
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-05-주간-계획">WEEK 05 주간 계획</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">WEEK 05 데일리 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%94%81-WEEK-05-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0">WEEK 05 주간 회고</a></li>
 </ul>
-</details></li>
+</details>
 
-<li><details>  
+<details>  
 <summary>WEEK 06</summary>  
 <ul>
     <li>WEEK 06 주간 계획</li>
@@ -149,7 +149,7 @@
     <li>WEEK 06 주간 회고</li>
 </ul>
 </details>
-</ul></li>
+</ul>
 
 <h2>📗 회의록</h2>
 <ul>
