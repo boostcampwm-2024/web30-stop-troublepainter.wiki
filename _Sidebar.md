@@ -156,13 +156,9 @@
       <li>
         <a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-4.-Canvas-%EA%B8%B0%EB%B3%B8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EC%A3%BC%EC%9A%94-%EC%9D%B4%EC%8A%88">Canvas 기본 기능 구현 주요 이슈</a>
       </li>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-4.-%EB%B3%B4%EA%B0%84%EB%B2%95-%EC%A0%81%EC%9A%A9-%EB%B0%8F-%EC%BB%A4%EC%84%9C-%EB%B3%B4%EC%A0%95
-">보간법 적용 및 커서 보정</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-4.-%EB%B3%B4%EA%B0%84%EB%B2%95-%EC%A0%81%EC%9A%A9-%EB%B0%8F-%EC%BB%A4%EC%84%9C-%EB%B3%B4%EC%A0%95">보간법 적용 및 커서 보정</a></li>
       <li>
-        <a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-4.-Canvas-Undo,-Redo-%EA%B5%AC%ED%98%84-%E2%80%90-path-%EB%8B%A8%EC%9C%84-%EA%B4%80%EB%A6%AC
-"
-          >Canvas Undo, Redo 구현 - path 단위 관리</a
-        >
+        <a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-4.-Canvas-Undo,-Redo-%EA%B5%AC%ED%98%84-%E2%80%90-path-%EB%8B%A8%EC%9C%84-%EA%B4%80%EB%A6%AC">Canvas Undo, Redo 구현 - path 단위 관리</a>
       </li>
       <li>
         <a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-4.-%EC%BA%94%EB%B2%84%EC%8A%A4-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94-%EC%8B%9C%EB%8F%84-%E2%80%90-requestAnimationFrame,-throttle,-offscreenCanvas"
