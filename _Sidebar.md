@@ -248,6 +248,12 @@
           >효율적인 사운드 관리를 위한 싱글톤 패턴 적용기: 게임 사운드 시스템 최적화</a
         >
       </li>
+      <li>
+        <a
+          href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-7.-%ED%8E%B8%EB%A6%AC%ED%95%9C-%EA%B2%8C%EC%9E%84-%ED%99%98%EA%B2%BD%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%8B%A8%EC%B6%95%ED%82%A4-%EC%A0%81%EC%9A%A9%EA%B8%B0:-custom-hook%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%9E%AC%EC%82%AC%EC%9A%A9"
+          >편리한 게임 환경을 위한 단축키 적용기: custom hook을 통한 재사용</a
+        >
+      </li>
     </ul>
   </li>
 
