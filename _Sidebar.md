@@ -99,7 +99,8 @@
   <li>
     <b>7. 트러블 슈팅 및 성능/UX 개선</b>
     <ul>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EB%B0%A9%EC%A7%80%EC%99%80-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EA%B5%AC%ED%98%84:-%EA%B2%8C%EC%9E%84-%EC%9D%B4%ED%83%88-%EB%B0%A9%EC%A7%80-%EC%A0%84%EB%9E%B5">🪵 React 환경에서의 새로고침 방지와 리다이렉트 구현: 게임 이탈 방지 전략</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EB%B0%A9%EC%A7%80%EC%99%80-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EA%B5%AC%ED%98%84:-%EA%B2%8C%EC%9E%84-%EC%9D%B4%ED%83%88-%EB%B0%A9%EC%A7%80-%EC%A0%84%EB%9E%B5">React 환경에서의 새로고침 방지와 리다이렉트 구현: 게임 이탈 방지 전략</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%82%AC%EC%9A%B4%EB%93%9C-%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%8B%B1%EA%B8%80%ED%86%A4-%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0:-%EA%B2%8C%EC%9E%84-%EC%82%AC%EC%9A%B4%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%B5%9C%EC%A0%81%ED%99%94">효율적인 사운드 관리를 위한 싱글톤 패턴 적용기: 게임 사운드 시스템 최적화</a></li>
     </ul>
   </li>
 
