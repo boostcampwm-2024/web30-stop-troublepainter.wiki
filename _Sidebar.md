@@ -88,9 +88,9 @@
   <li>
     <b>6. 디자인 시스템부터 문서화까지, 효율적인 컴포넌트 개발법</b>
     <ul>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%A2%8B%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%3F---Headless-Pattern">좋은 컴포넌트란 무엇인가? + Headless Pattern</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81:-Tailwind-CSS---cn.ts">효율적인 UI 컴포넌트 스타일링: Tailwind CSS + cn.ts</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-Tailwind-CSS%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B0%8F-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%B8%ED%8C%85">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-6.-%EC%A2%8B%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%3F---Headless-Pattern">좋은 컴포넌트란 무엇인가? + Headless Pattern</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-6.-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81:-Tailwind-CSS---cn.ts">효율적인 UI 컴포넌트 스타일링: Tailwind CSS + cn.ts</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-6.-Tailwind-CSS%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B0%8F-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%B8%ED%8C%85">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
     </ul>
   </li>
 
@@ -99,8 +99,8 @@
   <li>
     <b>7. 트러블 슈팅 및 성능/UX 개선</b>
     <ul>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EB%B0%A9%EC%A7%80%EC%99%80-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EA%B5%AC%ED%98%84:-%EA%B2%8C%EC%9E%84-%EC%9D%B4%ED%83%88-%EB%B0%A9%EC%A7%80-%EC%A0%84%EB%9E%B5">React 환경에서의 새로고침 방지와 리다이렉트 구현: 게임 이탈 방지 전략</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%82%AC%EC%9A%B4%EB%93%9C-%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%8B%B1%EA%B8%80%ED%86%A4-%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0:-%EA%B2%8C%EC%9E%84-%EC%82%AC%EC%9A%B4%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%B5%9C%EC%A0%81%ED%99%94">효율적인 사운드 관리를 위한 싱글톤 패턴 적용기: 게임 사운드 시스템 최적화</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-7.-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-%EC%83%88%EB%A1%9C%EA%B3%A0%EC%B9%A8-%EB%B0%A9%EC%A7%80%EC%99%80-%EB%A6%AC%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8-%EA%B5%AC%ED%98%84:-%EA%B2%8C%EC%9E%84-%EC%9D%B4%ED%83%88-%EB%B0%A9%EC%A7%80-%EC%A0%84%EB%9E%B5">React 환경에서의 새로고침 방지와 리다이렉트 구현: 게임 이탈 방지 전략</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-7.-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%82%AC%EC%9A%B4%EB%93%9C-%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%8B%B1%EA%B8%80%ED%86%A4-%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0:-%EA%B2%8C%EC%9E%84-%EC%82%AC%EC%9A%B4%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%B5%9C%EC%A0%81%ED%99%94">효율적인 사운드 관리를 위한 싱글톤 패턴 적용기: 게임 사운드 시스템 최적화</a></li>
     </ul>
   </li>
 
