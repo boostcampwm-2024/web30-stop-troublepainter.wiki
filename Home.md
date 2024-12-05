@@ -53,11 +53,11 @@ FE가 다섯명이라고? 좌충우돌 서버 구현기
 
 [🔗 자세히 보기](https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/5.-%EC%BA%94%EB%B2%84%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%88%98%EC%A0%9C-CRDT-%EA%B5%AC%ED%98%84%EA%B8%B0) 
 
-### 좋은 FE 설계 
+### 효율적인 FE 설계 
 
 저희 팀은 재사용성, 유연성, 일관된 디자인을 핵심 가치로, UI와 로직을 분리하는 `Headless Pattern`과 Tailwind CSS의 최적화 도구들을 도입했습니다. 특히 조건부 스타일링을 위한 `clsx`, 클래스 충돌 해결을 위한 `tailwind-merge`, 타입 안전한 컴포넌트 변형 관리를 위한 `class-variance-authority(cva)`를 활용하여 **견고한 컴포넌트 아키텍처를 구축**했습니다.
 
-[🔗 자세히 보기](https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/6.-%EC%A2%8B%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0)
+[🔗 자세히 보기](https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/6.-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-FE-%EC%84%A4%EA%B3%84)
 
 
 <br/>
