@@ -35,8 +35,6 @@
     <b>2. 실시간 통신</b>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-%EC%96%91%EB%B0%A9%ED%96%A5-%EC%9B%B9-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%A7%84%ED%99%94:-HTTP%EB%8A%94-%EB%B0%94%EB%B3%B4~">양방향 웹 통신의 진화: HTTP는 바보~</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EA%B5%AC%ED%98%84%EA%B8%B0:-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">웹소켓 클라이언트 구현기: React 환경에서 효율적인 웹소켓 아키텍처</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%BD%94%EB%93%9C-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EA%B3%B5%EC%9C%A0">웹소켓 클라이언트 코드 분석 및 공유</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebRTC%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC">WebRTC에 대하여</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebRTC-%EA%B5%AC%ED%98%84-%EB%B0%A9%EC%8B%9D">WebRTC 구현 방식</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebRTC-%EC%8B%A4%EC%8A%B5-(1)-:-1:1-Mesh-%EB%B0%A9%EC%8B%9D">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
@@ -86,11 +84,13 @@
 <br>
 
   <li>
-    <b>6. 디자인 시스템부터 문서화까지, 효율적인 컴포넌트 개발법</b>
+    <b>6. 컴포넌트 패턴부터 웹소켓까지, 효율적인 FE 설계</b>
     <ul>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-6.-%EC%A2%8B%EC%9D%80-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%3F---Headless-Pattern">좋은 컴포넌트란 무엇인가? + Headless Pattern</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-6.-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81:-Tailwind-CSS---cn.ts">효율적인 UI 컴포넌트 스타일링: Tailwind CSS + cn.ts</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-6.-Tailwind-CSS%EB%A1%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B0%8F-UI-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%B8%ED%8C%85">Tailwind CSS로 디자인 시스템 및 UI 컴포넌트 세팅</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EA%B5%AC%ED%98%84%EA%B8%B0:-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">웹소켓 클라이언트 구현기: React 환경에서 효율적인 웹소켓 아키텍처</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%BD%94%EB%93%9C-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EA%B3%B5%EC%9C%A0">웹소켓 클라이언트 코드 분석 및 공유</a></li>
     </ul>
   </li>
 
