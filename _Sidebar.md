@@ -37,12 +37,12 @@
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%96%91%EB%B0%A9%ED%96%A5-%EC%9B%B9-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%A7%84%ED%99%94:-HTTP%EB%8A%94-%EB%B0%94%EB%B3%B4~">양방향 웹 통신의 진화: HTTP는 바보~</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EA%B5%AC%ED%98%84%EA%B8%B0:-React-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">웹소켓 클라이언트 구현기: React 환경에서 효율적인 웹소켓 아키텍처</a></li>
       <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%BD%94%EB%93%9C-%EB%B6%84%EC%84%9D-%EB%B0%8F-%EA%B3%B5%EC%9C%A0">웹소켓 클라이언트 코드 분석 및 공유</a></li>
-      <li><a href="https://www.notion.so/WebRTC-6295f5d1252b4f79a08fd7bdc1f9d297">WebRTC에 대하여</a></li>
-      <li><a href="https://www.notion.so/WebRTC-41b108115388436fbb36631b17574bdf">WebRTC 구현 방식</a></li>
-      <li><a href="https://www.notion.so/WebRTC-1-1-1-Mesh-d12ee68450f446169c07093c6110e5ac">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
-      <li><a href="https://www.notion.so/WebRTC-2-1-N-Mesh-9b97474b02d74525b0ae34c6c072f08e">WebRTC 실습 (2) : 1:N Mesh 방식</a></li>
-      <li><a href="https://www.notion.so/WebRTC-Websocket-697dc8056504425dbe76017882f101e7">WebRTC에서 Websocket으로</a></li>
-      <li><a href="https://www.notion.so/WebSocket-5c614b2a97d94d789034a2d45b5135df">WebSocket 서버</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebRTC%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC">WebRTC에 대하여</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebRTC-%EA%B5%AC%ED%98%84-%EB%B0%A9%EC%8B%9D">WebRTC 구현 방식</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebRTC-%EC%8B%A4%EC%8A%B5-(1)-:-1:1-Mesh-%EB%B0%A9%EC%8B%9D">WebRTC 실습 (1) : 1:1 Mesh 방식</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebRTC-%EC%8B%A4%EC%8A%B5-(2)-:-1:N-Mesh-%EB%B0%A9%EC%8B%9D">WebRTC 실습 (2) : 1:N Mesh 방식</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebRTC%EC%97%90%EC%84%9C-Websocket%EC%9C%BC%EB%A1%9C">WebRTC에서 Websocket으로</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%F0%9F%AA%B5-2.-WebSocket-%EC%84%9C%EB%B2%84">WebSocket 서버</a></li>
     </ul>
   </li>
 
