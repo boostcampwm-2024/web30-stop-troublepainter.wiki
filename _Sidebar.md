@@ -51,11 +51,11 @@
   <li>
     <b>3. 인프라 및 배포</b>
     <ul>
-      <li><a href="https://www.notion.so/1-fc69ec2eaa8a459d8a813b1195586dc5">인프라 실습(1) : 인스턴스 생성</a></li>
-      <li><a href="https://www.notion.so/2-60696192ca2c4e518d560405ed0faff5">인프라 실습(2) : 도커 없이 배포하기</a></li>
-      <li><a href="https://www.notion.so/3-CI-CD-70aaf8ff6bbb4068a60649aa0c8c1d81">인프라 실습(3) : 도커 없이 배포하기 + CI/CD</a></li>
-      <li><a href="https://www.notion.so/4-CI-CD-3a74c5116c2b45698b4eed53d009c961">인프라 실습(4) : 도커로 배포하기 + CI/CD</a></li>
-      <li><a href="https://www.notion.so/5-d4ee27ebb83e4476bce438ce765e2ef4">인프라 실습(5): 실제 프로젝트에 적용해보기</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%8B%A4%EC%8A%B5(1)-:-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%83%9D%EC%84%B1">인프라 실습(1) : 인스턴스 생성</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%8B%A4%EC%8A%B5(2)-:-%EB%8F%84%EC%BB%A4-%EC%97%86%EC%9D%B4-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0">인프라 실습(2) : 도커 없이 배포하기</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%8B%A4%EC%8A%B5(3)-:-%EB%8F%84%EC%BB%A4-%EC%97%86%EC%9D%B4-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0---CI-CD">인프라 실습(3) : 도커 없이 배포하기 + CI/CD</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%8B%A4%EC%8A%B5(4)-:-%EB%8F%84%EC%BB%A4%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0---CI-CD">인프라 실습(4) : 도커로 배포하기 + CI/CD</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%8B%A4%EC%8A%B5(5):-%EC%8B%A4%EC%A0%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0">인프라 실습(5): 실제 프로젝트에 적용해보기</a></li>
     </ul>
   </li>
 
