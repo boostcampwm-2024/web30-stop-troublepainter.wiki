@@ -179,12 +179,12 @@
     <b>5. 캔버스 동기화를 위한 수제 CRDT 구현기</b>
     <ul>
       <li>
-        <a href="https://inquisitive-beret-c36.notion.site/CRDT-Last-Write-Wins-3ff9117642d64ac3b599448d50e56c09"
+        <a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/CRDT-(Last%E2%80%90Write%E2%80%90Wins)"
           >CRDT (Last-Write-Wins)</a
         >
       </li>
       <li>
-        <a href="https://inquisitive-beret-c36.notion.site/8e3450261f5a425ba9b7198728c1b07f"
+        <a href="https://github.com/boostcampwm-2024/web30-stop-troublepainter/wiki/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%ED%99%98%EA%B2%BD-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%88%B4-%EB%B9%84%EA%B5%90%ED%95%98%EA%B8%B0"
           >브라우저 환경 테스트 툴 비교하기</a
         >
       </li>
